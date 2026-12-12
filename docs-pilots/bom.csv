@@ -1,0 +1,7 @@
+category,item,quantity,unit_cost,status,notes
+Compute,Raspberry Pi 5,1,,,Confirm RAM variant
+Sensors,GPS receiver,1,,,UART
+Sensors,IMU,1,,,MPU-6050 or BNO085
+Sensors,SCD41 CO2 sensor,1,,,I2C
+Power,5A buck converter,1,,,Vehicle supply protection required
+Audio,Speaker,1,,,Offline alerts

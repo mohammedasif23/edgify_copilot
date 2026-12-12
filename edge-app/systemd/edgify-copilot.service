@@ -1,0 +1,13 @@
+[Unit]
+Description=Edgify Copilot edge runtime
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/edgify-copilot
+ExecStart=/home/pi/edgify-copilot/.venv/bin/python edge-app/main.py
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

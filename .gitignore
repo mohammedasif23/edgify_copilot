@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Raw media and captures
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.h264
+*.jpg
+*.jpeg
+*.png
+
+# Large model exports (store approved release artifacts separately)
+ai-models/weights/*
+!ai-models/weights/.gitkeep
+*.onnx
+*.pt
+*.ncnn
+
+# Local runtime data
+edge-app/data/*.sqlite
+!edge-app/data/.gitkeep
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
